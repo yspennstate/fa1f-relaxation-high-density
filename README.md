@@ -1,5 +1,7 @@
 # Relaxation of the one-dimensional Fredrickson-Andersen model from a single infection at high density
 
+Zenodo: [doi:10.5281/zenodo.24190176](https://doi.org/10.5281/zenodo.24190176) (all versions).
+
 Yitzchak Shmalo
 
 The one-spin facilitated Fredrickson-Andersen model (FA-1f) on Z, with equilibrium density q of infected
